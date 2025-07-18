@@ -1,0 +1,1 @@
+Inquiries regarding the project or requests for pre-publication access are to be directed to [simon.hackl(at)uni-tuebingen.de](mailto:simon.hackl@uni-tuebingen.de). This project receives funding _To support the development of a broadly effective syphilis vaccine_ from the Gates Foundation [INV-072205].
